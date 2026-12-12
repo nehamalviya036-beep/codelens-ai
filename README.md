@@ -116,15 +116,6 @@ CodeLens AI aims to provide an intelligent platform that helps developers unders
 - User authentication and personalized dashboards.
 - Code history and analysis reports.
 
-## 👩‍💻 Project Team Members
-
-| S.No. | Name | Enrollment Number |
-|---|---|---|
-| 1 | Neha Malviya | 0127CS231098 |
-| 2 | Sangeeta Lowanshi | 0127CS231148 |
-| 3 | Roshni Pal | 0127CS231141 |
-| 4 | Yashwani Kushwaha | 0127CS231196 |
-
 ## 🎓 Academic Project
 
 This project is developed as part of the Bachelor of Technology (B.Tech) in Computer Science and Engineering academic curriculum.
